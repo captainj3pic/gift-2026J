@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width= device-width, initial-scale = 1.0" />
+        <title>Captain_J3</title>
+        <link rel="icon" type="image/x-icon" href="plane.jpg">
+        <link rel="stylesheet" href="main.css" />
+    </head>
+  <body>
+
+    <main>
+    <header>
+        <h2>Captain's J3 Gift To You</header></h2><br />
+    <img src="plane.jpg" style="height: 66px; width: 66px; border-radius: 50%;">      <i class="i">The Bright Reality Of Nature</i>
+          </header>
+   
+                    <div class="box-container" onclick="explodeBox()">   
+      <img class="lid" src="box.png" alt="lid" />
+      <div class="message"><b>&#127882;  &#129395; &#127882;</b>
+        <br><i style="font-size: 12px;"> Psalms 139:13 - 14</i><button style="background-color: rgb(3, 3, 3); color: rgb(229, 229, 230);"><b style="font-size: 48px;">YOU ARE SO SPECIAL</button></div>
+    
+</div>
+      <div class="words">
+        <p class="p1">
+          <b>Hi</b><br />
+          Daling you are the most precious person all over the earth<br />
+          am always happy to see you blessed in all that you do<br />
+          in all your life. Well the LORD JESUS CHRIST has blessed <br />
+          you & me with much abundantly grace to live to see this Day<br /> 
+         
+             </p>
+</div>
+     <div class="whatssappTrick">
+      Click the Button bellow to recieve Your Gift!!!<br>
+     <a href="https://wa.me/255689953675?text=Hello!20%I'm20%claiming20%my20%GIFT." target="_blank"> <button class="gift-btn">Get A Gift</button></a>
+     </div>
+
+      </main>
+      <footer style="font-size: medium;">
+      <div class="contact">
+        <input type="text" id="message" placeholder="Enter Your Name ..." />
+        <button class="button" onclick="sendToWhatssApp()">send<br /> &#128073;</button>
+      </div>
+                    <div class="autthor" style=" display: fixed; color: aliceblue; text-align: center; background-color: rgb(99, 0, 20);">
+       <img src="Cjosh.jpg" width="50px" height="50px" style="border-radius: 50px;"> &#169; Captain J<sup>3</sup><sub>S</sub>
+      </div>
+
+    </footer>
+
+              <script>
+                function explodeBox() {
+                  document.querySelector('.box-container').classList.add('explode');
+                }
+
+                function sendToWhatssApp() {
+                  const message = document.getElementById("message").value;
+                  if (!message) {
+                    alert("Please write a Message first.");
+                    return;
+                  }
+                  const siteLink = `https://${window.location.host}`;
+                  const customText = "&#127876; You Are So Special...";
+                  const fullMessage = `${customText} ${message}\n${siteLink}`;
+                  const encodedMessage = encodeURIComponent(fullMessage);
+                   const whatsappURL = `https://wa.me/?text=${encodedMessage}`;
+                   window.open(whatsappURL, "_blank");
+                }
+
+    </script>
+
+  </body>
+</html>  

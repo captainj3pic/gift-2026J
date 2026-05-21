@@ -1,0 +1,158 @@
+
+  * {
+    box-sizing: border-box;
+  }
+  body {
+    max-width: 100%;
+    border: 24px solid transparent;
+    border-image: url('flower1.jpg') 10 round;
+    border-image-width: 6px;
+    background-image: linear-gradient(blue, purple, rgb(12, 104, 243));
+  }
+    
+   header {
+    color: #04f2ce;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    margin-top: 74px;
+    height: 129px;
+    width: 100%;
+    font-size: 14px;
+    display: flexbox;
+       }
+       header h2 {
+        text-decoration: wavy;
+        font-family: algerian;
+        font-weight: 900;
+       }
+      .i {
+        color: rgb(255, 242, 0);
+        font-size: 14px;
+        font-weight: 400;
+      }
+
+
+
+
+.box-container {
+  margin-top: 12px;
+  margin-left: 42.5%;
+  position: relative;
+  width: 100px;
+  height: 100px;
+  cursor: pointer;
+}
+
+.lid {
+  position: absolute;
+  width: 180%;
+  height: 180%;
+  transition: all 0.6s ease;
+}
+.lid {
+  z-index: 2;
+}
+
+.message {
+  position: absolute;
+  top: 45%;
+  width: 100%;
+  text-align: center;
+  margin-top: -36px;
+  font-size: 1px;
+  color: rgb(255, 234, 0);
+  opacity: 0;
+  transform: scale(0.5);
+  transition: all 0.6s ease;
+  z-index: 3;
+}
+
+ .explode .lid {
+  transform: translateY(-200px) rotate(720deg) scale(0.3);
+  opacity: 0;
+ }
+
+ .explode .message {
+  opacity: 1;
+  transform: scale(1.2);
+ }
+
+ .contact {
+  margin-top: 67px;
+  background: crimson;
+  border-radius: 16px;
+  height: 86px;
+ }
+
+.contact input[type="text"] {
+  height: 46px;
+}
+.contact input[type="text"]::placeholder {
+  color: goldenrod;
+}
+.contact input[type="text"]:hover {
+  color: rgb(16, 0, 245);
+  text-decoration: bold;
+}
+ .contact input[type="text"], .button {
+  background-color: dodgerblue;
+  outline: none;
+  border: 1px double skyblue;
+  border-radius: 6px;
+ }
+ .button {
+  box-shadow: 0 5px 12px 17px 0 rgba(24, 21, 21, 0.55), 0 14px 20px 0 rgb(24, 19, 12);
+
+ }
+
+ .button:hover {
+  color: aliceblue;
+  background-color: rgb(32, 13, 57);
+  transform: translateX(67deg);
+   box-shadow: 0 2px 8px 14px 0 rgba(24, 21, 21, 0.55), 0 4px 40px 0 bisque;
+
+ }
+
+    .words {
+      text-align: center;
+      display: inherit;
+      align-items: center;
+      justify-content: center;
+    }
+    .words .p1 {
+      user-select: none;
+      color: rgb(255, 179, 0);
+      background-color: rgba(26, 56, 55, 0.51);
+      margin-top: 86px;
+      border-right: 32px solid steelblue;
+      border-top: 26px solid slateblue;
+      border-left: 36px steelblue;
+      font-size: large;
+      border-radius: 12px;
+
+    }
+
+    .whatssappTrick {
+      font-size: 18px;
+
+    }
+
+    .gift-btn  {
+      color: steelblue;
+      background-color: rgb(227, 148, 0);
+      height: 42px;
+      border-radius: 16px;
+      font-size: 18px;
+      text-decoration: dashed;
+      text-decoration: wavy;
+      box-shadow: 0 5px 12px 17px 0 rgba(24, 21, 21, 0.55), 0 14px 20px 0 rgb(24, 19, 12);
+      cursor: pointer;
+    }
+    .gift-btn:hover  {
+      color: rgb(195, 26, 247);
+      background-color: rgb(32, 13, 57);
+     transform: translateX(67deg);
+      box-shadow: 0 2px 8px 14px 0 rgba(24, 21, 21, 0.55), 0 4px 40px 0 bisque;
+
+    }
