@@ -39,7 +39,7 @@
       </main>
       <footer style="font-size: medium;">
       <div class="contact">
-        <input type="text" id="message" placeholder="Enter Your Name ..." />
+        <input type="text" id="message" placeholder="Contact Developer ..." onclick="alert('This feature is disabled in your region. Get a gift instead By Pressing the button above')" disaed/>
         <button class="button" onclick="sendToWhatssApp()">send<br /> &#128073;</button>
       </div>
                     <div class="autthor" style=" display: fixed; color: aliceblue; text-align: center; background-color: rgb(99, 0, 20);">
@@ -60,10 +60,8 @@
                     return;
                   }
                   const siteLink = `https://${window.location.host}`;
-                  const customText = "&#127876; You Are So Special...";
-                  const fullMessage = `${customText} ${message}\n${siteLink}`;
-                  const encodedMessage = encodeURIComponent(fullMessage);
-                   const whatsappURL = `https://wa.me/?text=${encodedMessage}`;
+                  const fullMessage = `You Are So Special...\n${message}\n${sitelink}`;
+                   const whatsappURL = `https://wa.me/?text=${encodeURIComponent(fullMessage)}`;
                    window.open(whatsappURL, "_blank");
                 }
 
